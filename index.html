@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio เฌอลินญ์ เลิศกรธีรนันท์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:{50:'#eef3fb',100:'#d9e4f5',600:'#1e3a6e',700:'#162c55',800:'#0f2144',900:'#0a1730'}},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-navy-900 text-white shadow">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-lg"> <span class="text-sky-300">เฌอลินญ์Portfolio</span></a>
+    <button id="menuBtn" class="md:hidden p-2" aria-label="เมนู">☰</button>
+    <ul id="menu" class="hidden md:flex gap-1 text-sm absolute md:static top-16 left-0 right-0 bg-navy-900 md:bg-transparent flex-col md:flex-row p-4 md:p-0">
+      <li><a href="index.html" class="block px-3 py-2 rounded bg-sky-400 text-navy-900 font-medium">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-3 py-2 rounded hover:bg-navy-700">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" class="block px-3 py-2 rounded hover:bg-navy-700">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-3 py-2 rounded hover:bg-navy-700">กิจกรรม/เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-3 py-2 rounded hover:bg-navy-700">ติดต่อ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="bg-gradient-to-br from-navy-900 to-navy-700 text-white">
+  <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-sky-300 mb-2">Portfolio สำหรับ TCAS รอบ 1</p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">สวัสดีค่ะ ฉันชื่อ<br>เฌอลินญ์ เลิศกรธีรนันท์</h1>
+      <p class="mt-4 text-slate-200">นักเรียนชั้น ม.5 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา แผนการเรียนวิทย์-คณิต-อังกฤษ</p>
+      <p class="mt-2 text-slate-200">เป้าหมาย: <strong class="text-white">คณะบริหารธุรกิจ สาขาวิชาการเงิน</strong></p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="projects.html" class="px-6 py-3 rounded-lg bg-sky-400 text-navy-900 font-semibold hover:bg-sky-300">ดูผลงานของฉัน</a>
+        <a href="contact.html" class="px-6 py-3 rounded-lg border border-white/60 hover:bg-white/10">ติดต่อฉัน</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+      <img src="images/S__31031300.jpg" alt="รูปโปรไฟล์นักเรียน" class="w-64 h-64 md:w-80 md:h-80 object-cover aspect-square rounded-full border-4 border-sky-300 shadow-xl">
+    </div>
+  </div>
+</section>
+
+<!-- ===== ผลงานเด่น ===== -->
+<section class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="text-2xl font-bold text-navy-800">ผลงานเด่น</h2>
+  <p class="text-slate-500 mb-8">3 ผลงานที่ภูมิใจที่สุด</p>
+  <div class="grid md:grid-cols-3 gap-6">
+    <a href="projects.html" class="group bg-white rounded-xl shadow overflow-hidden border border-slate-100">
+      <!-- เปลี่ยนเป็นรูปปกผลงานเด่นที่ 1: images/featured-1.jpg -->
+      <img src="images/S__31023109.jpg" alt="ผลงานเด่น 1" class="w-full aspect-video object-cover group-hover:opacity-90">
+      <div class="p-4"><h3 class="font-semibold text-navy-800">แข่งวิ่ง200เมตร&nbsp;</h3>
+    <p class="text-sm text-slate-500 mt-1">กีฬาสีโรงเรียน ได้รับรางวัลเหรียญเงิน</p>
+    </div>
+    </a>
+    <a href="projects.html" class="group bg-white rounded-xl shadow overflow-hidden border border-slate-100">
+      <!-- เปลี่ยนเป็นรูปปกผลงานเด่นที่ 2: images/featured-2.jpg -->
+      <img src="images/S__31023110.jpg" alt="ผลงานเด่น 2" class="w-full aspect-video object-cover group-hover:opacity-90">
+      <div class="p-4"><h3 class="font-semibold text-navy-800">รับรางวัล&nbsp;</h3>
+    <p class="text-sm text-slate-500 mt-1">&nbsp;เหรียญเงิน</p>
+    </div>
+    </a>
+    <a href="projects.html" class="group bg-white rounded-xl shadow overflow-hidden border border-slate-100">
+      <!-- เปลี่ยนเป็นรูปปกผลงานเด่นที่ 3: images/featured-3.jpg -->
+      <img src="images/S__31023111.jpg" alt="ผลงานเด่น 3" class="w-full aspect-video object-cover group-hover:opacity-90">
+      <div class="p-4"><h3 class="font-semibold text-navy-800">&nbsp;แข่งวอลเลย์บอล</h3>
+    <p class="text-sm text-slate-500 mt-1">กีฬาสีโรงเรียน ได้รับรางวัลเหรียญทอง&nbsp;</p>
+    </div>
+    </a>
+  </div>
+</section>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy-900 text-slate-300 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-3">
+    <p>© 2026 เฌอลินญ์ เลิศกรธีรนันท์ · Student Portfolio สำหรับ TCAS</p>
+    <p>natnicha.example@gmail.com · 081-234-5678</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>

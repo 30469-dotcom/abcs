@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เกี่ยวกับฉัน | Portfolio ณัฐณิชา ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:{50:'#eef3fb',100:'#d9e4f5',600:'#1e3a6e',700:'#162c55',800:'#0f2144',900:'#0a1730'}},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-navy-900 text-white shadow">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-lg">ณัฐณิชา <span class="text-sky-300">Portfolio</span></a>
+    <button id="menuBtn" class="md:hidden p-2" aria-label="เมนู">☰</button>
+    <ul id="menu" class="hidden md:flex gap-1 text-sm absolute md:static top-16 left-0 right-0 bg-navy-900 md:bg-transparent flex-col md:flex-row p-4 md:p-0">
+      <li><a href="index.html" class="block px-3 py-2 rounded hover:bg-navy-700">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-3 py-2 rounded bg-sky-400 text-navy-900 font-medium">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" class="block px-3 py-2 rounded hover:bg-navy-700">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-3 py-2 rounded hover:bg-navy-700">กิจกรรม/เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-3 py-2 rounded hover:bg-navy-700">ติดต่อ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="bg-navy-50">
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold text-navy-800">เกี่ยวกับฉัน</h1>
+    <p class="text-slate-500">ประวัติส่วนตัว การศึกษา และเป้าหมาย</p>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-5 gap-10">
+  <div class="md:col-span-2">
+    <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนหรือรูปของคุณ: images/about.jpg -->
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg">
+  </div>
+  <div class="md:col-span-3 space-y-8">
+    <div>
+      <h2 class="text-xl font-semibold text-navy-800 mb-2">ประวัติส่วนตัว</h2>
+      <p>ชื่อ ณัฐณิชา ใจดี (ชื่อเล่น: นุ่น) อายุ 17 ปี เกิดและเติบโตที่กรุงเทพฯ ชอบแก้ปัญหาด้วยตรรกะและเทคโนโลยี เริ่มเขียนโปรแกรมครั้งแรกตอน ม.3 และมีความสุขเมื่อได้เห็นสิ่งที่สร้างขึ้นช่วยคนอื่นได้จริง</p>
+    </div>
+    <div>
+      <h2 class="text-xl font-semibold text-navy-800 mb-3">ข้อมูลการศึกษา</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="p-4 rounded-xl bg-navy-50"><p class="text-sm text-slate-500">สถานศึกษา</p><p class="font-medium">โรงเรียนสวนกุหลาบวิทยาลัย</p></div>
+        <div class="p-4 rounded-xl bg-navy-50"><p class="text-sm text-slate-500">แผนการเรียน</p><p class="font-medium">วิทยาศาสตร์-คณิตศาสตร์</p></div>
+        <div class="p-4 rounded-xl bg-navy-900 text-white"><p class="text-sm text-sky-300">GPAX (ถึง ม.5 เทอม 2)</p><p class="text-3xl font-bold">3.85</p></div>
+        <div class="p-4 rounded-xl bg-navy-50"><p class="text-sm text-slate-500">ปีที่จบการศึกษา</p><p class="font-medium">2569</p></div>
+      </div>
+    </div>
+    <div>
+      <h2 class="text-xl font-semibold text-navy-800 mb-2">Statement of Purpose</h2>
+      <p class="border-l-4 border-sky-400 pl-4 text-slate-600">ฉันต้องการศึกษาวิศวกรรมคอมพิวเตอร์ เพราะเชื่อว่าซอฟต์แวร์และฮาร์ดแวร์ร่วมกันแก้ปัญหาในชีวิตจริงได้ จากโครงงานระบบรดน้ำอัตโนมัติและการสอนน้องเขียนโปรแกรม ฉันเรียนรู้ว่าเทคโนโลยีที่ดีต้องเข้าใจผู้ใช้ ฉันตั้งใจพัฒนาตนเองเพื่อสร้างนวัตกรรมที่ช่วยเกษตรกรและโรงเรียนขนาดเล็กในอนาคต</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-navy-50">
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-navy-800 mb-6">ทักษะความสามารถ</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">💻</div><p class="font-medium mt-2">Python / C++</p><p class="text-xs text-slate-500">การเขียนโปรแกรม</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🔬</div><p class="font-medium mt-2">วิจัยและทดลอง</p><p class="text-xs text-slate-500">โครงงานวิทยาศาสตร์</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🎨</div><p class="font-medium mt-2">Canva / Figma</p><p class="text-xs text-slate-500">ออกแบบสื่อ</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🗣️</div><p class="font-medium mt-2">นำเสนอ</p><p class="text-xs text-slate-500">พูดและทำงานเป็นทีม</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🌐</div><p class="font-medium mt-2">ภาษาอังกฤษ</p><p class="text-xs text-slate-500">IELTS 6.5</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">📐</div><p class="font-medium mt-2">คณิตศาสตร์</p><p class="text-xs text-slate-500">สอวน. ระดับค่าย 1</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🔌</div><p class="font-medium mt-2">Arduino / IoT</p><p class="text-xs text-slate-500">วงจรและเซนเซอร์</p></div>
+      <div class="bg-white rounded-xl p-5 shadow-sm text-center"><div class="text-3xl">🤝</div><p class="font-medium mt-2">จิตอาสา</p><p class="text-xs text-slate-500">สอนน้อง 60+ ชั่วโมง</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy-900 text-slate-300 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-3">
+    <p>© 2026 ณัฐณิชา ใจดี · Student Portfolio สำหรับ TCAS</p>
+    <p>natnicha.example@gmail.com · 081-234-5678</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>
